@@ -1,0 +1,24 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+
+scrape_configs:
+  - job_name: "cluster-manager"
+    static_configs:
+      - targets: ["cluster-manager:11434"]
+    metrics_path: /metrics
+
+  - job_name: "node-exporter"
+    static_configs:
+      - targets: ["node-exporter:9100"]
+
+  # Aggiunge automaticamente i nodi Android se espongono /metrics
+  - job_name: "android-nodes"
+    static_configs:
+      - targets:
+          - "192.168.1.20:9100"
+          - "192.168.1.21:9100"
+          - "192.168.1.22:9100"
+    relabel_configs:
+      - source_labels: [__address__]
+        target_label: instance

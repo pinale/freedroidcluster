@@ -1,0 +1,50 @@
+cluster:
+  name: "android-llm-cluster"
+  orchestrator:
+    host: "192.168.1.10"
+    api_port: 11434
+    dashboard_port: 3000
+
+nodes:
+  - id: "node-01"
+    host: "192.168.1.20"
+    port: 8080
+    ssh_port: 8022
+    model: "phi-3-mini"
+    ram_gb: 8
+    enabled: true
+
+  - id: "node-02"
+    host: "192.168.1.21"
+    port: 8080
+    ssh_port: 8022
+    model: "phi-3-mini"
+    ram_gb: 8
+    enabled: true
+
+  - id: "node-03"
+    host: "192.168.1.22"
+    port: 8080
+    ssh_port: 8022
+    model: "llama-3.2-3b"
+    ram_gb: 6
+    enabled: true
+
+load_balancing:
+  strategy: "least_loaded"   # round_robin | least_loaded | random
+  health_check_interval: 30
+  timeout: 120
+
+models:
+  phi-3-mini:
+    context_length: 4096
+    max_tokens: 512
+  llama-3.2-3b:
+    context_length: 4096
+    max_tokens: 512
+  codellama-7b:
+    context_length: 8192
+    max_tokens: 1024
+  mistral-7b:
+    context_length: 4096
+    max_tokens: 512
