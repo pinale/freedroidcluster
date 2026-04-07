@@ -30,7 +30,7 @@
 Questo progetto consente di costruire un **cluster di smartphone Android riciclati o economici** che eseguono modelli LLM open source (Llama, Phi, Mistral, Gemma ecc.) tramite **llama.cpp** (compilato per ARM). Il cluster espone un'**API compatibile OpenAI** che può essere consumata da **VS Code + Continue** come backend AI per assistenza al codice, completamento, refactoring e agent loop.
 
 ### Vantaggi
-- 💰 Costo contenuto (telefoni usati a 30–100€)
+- 💰 Costo zero (ad eccezzione dell'energia elettrica)
 - ⚡ CPU ARM efficienti nel consumo energetico
 - 🔧 Completamente offline e privato
 - 📈 Scalabile aggiungendo nuovi nodi
@@ -102,7 +102,7 @@ Questo progetto consente di costruire un **cluster di smartphone Android ricicla
 ### Cluster Minimo Funzionante (3 nodi)
 
 ```
-3× telefoni Android (es. Xiaomi Redmi Note 10 Pro, ~50-80€ usato)
+3× telefoni Android di recupero (es. Xiaomi Redmi Note 10 Pro)
 1× Raspberry Pi 5 (4 GB) oppure vecchio PC come orchestrator
 1× Switch di rete 8 porte (o router con porte libere)
 1× USB Hub alimentato 10 porte
@@ -153,7 +153,7 @@ Cavi Ethernet + adattatori USB-C/Ethernet per i telefoni
 | Pixel 6 | 8 GB | Google Tensor G1 | Buon supporto Android |
 | Poco F3 | 6–8 GB | Snapdragon 870 | Top performance/prezzo |
 
-> **Consiglio:** Per iniziare, acquista 3× **Poco X3 Pro** o **Redmi Note 10 Pro** usati. Con ~150–200€ hai un cluster funzionante per modelli 3B–7B quantizzati.
+> **Consiglio:** Per iniziare, 3× **Poco X3 Pro** o **Redmi Note 10 Pro** usati. per un cluster funzionante per modelli 3B–7B quantizzati.
 
 ---
 
