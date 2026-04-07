@@ -30,7 +30,7 @@
 Questo progetto consente di costruire un **cluster di smartphone Android riciclati o economici** che eseguono modelli LLM open source (Llama, Phi, Mistral, Gemma ecc.) tramite **llama.cpp** (compilato per ARM). Il cluster espone un'**API compatibile OpenAI** che può essere consumata da **VS Code + Continue** come backend AI per assistenza al codice, completamento, refactoring e agent loop.
 
 ### Vantaggi
-- 💰 Costo zero (ad eccezzione dell'energia elettrica)
+- 💰 Basso Costo 
 - ⚡ CPU ARM efficienti nel consumo energetico
 - 🔧 Completamente offline e privato
 - 📈 Scalabile aggiungendo nuovi nodi
@@ -133,7 +133,7 @@ Cavi Ethernet + adattatori USB-C/Ethernet per i telefoni
 
 ## 📱 Dispositivi Consigliati
 
-### Fascia Entry-Level (6–8 GB RAM) — ~40–80€ usato
+### Fascia Entry-Level (6–8 GB RAM) 
 
 | Modello | RAM | SoC | Note |
 |---|---|---|---|
@@ -143,7 +143,7 @@ Cavi Ethernet + adattatori USB-C/Ethernet per i telefoni
 | Poco X3 Pro | 6–8 GB | Snapdragon 860 | Veloce, economico |
 | Motorola Edge 20 | 6 GB | Snapdragon 778G | Compatto |
 
-### Fascia Performance (8–12 GB RAM) — ~80–150€ usato
+### Fascia Performance (8–12 GB RAM) 
 
 | Modello | RAM | SoC | Note |
 |---|---|---|---|
